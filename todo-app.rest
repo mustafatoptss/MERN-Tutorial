@@ -1,0 +1,62 @@
+### GET /
+GET http://localhost:5003
+
+###
+
+POST http://localhost:5003/auth/register
+Content-Type: application/json
+
+{
+    "username": "özge11",
+    "password": "12312311"
+}
+###
+POST http://localhost:5003/auth/login
+Content-Type: application/json
+
+{
+     "username": "özge11",
+    "password": "12312311" 
+}
+
+### Fetch all todos 
+GET http://localhost:5003/todos
+Authorization: yJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzYwNzA2OTcyLCJleHAiOjE3NjA3OTMzNzJ9.pZgCZb95EilTKjCerURt6PnEdmYyDjfTVY5uT_arNWs
+
+###
+
+POST http://localhost:5003/todos
+Authorization: yJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzYwNzA2OTcyLCJleHAiOjE3NjA3OTMzNzJ9.pZgCZb95EilTKjCerURt6PnEdmYyDjfTVY5uT_arNWs
+Content-Type: application/json
+
+
+{
+ "task" : "Finilllsh coding the projects"
+}
+
+
+### UPDATE a todo PUT /TODOS/:ID
+
+PUT http://localhost:5003/todos/3?page=4'
+Authorization: yJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzYwNzA2OTcyLCJleHAiOjE3NjA3OTMzNzJ9.pZgCZb95EilTKjCerURt6PnEdmYyDjfTVY5uT_arNWs
+Content-Type: application/json
+
+
+
+{
+    "completed" : 1
+ 
+}
+
+
+
+### Delete a todo PUT /TODOS/:ID
+
+DELETE http://localhost:5003/todos/2?page=4'
+Authorization: yJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzYwNzA2OTcyLCJleHAiOjE3NjA3OTMzNzJ9.pZgCZb95EilTKjCerURt6PnEdmYyDjfTVY5uT_arNWs
+
+
+
+
+
+
